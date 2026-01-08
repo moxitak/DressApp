@@ -1,0 +1,7 @@
+{
+  "name": "LumiStyle AI Advisor",
+  "description": "An AI-powered personal fashion and hairstyle consultant that analyzes your unique features to provide personalized, occasion-based styling advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
